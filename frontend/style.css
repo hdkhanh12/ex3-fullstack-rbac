@@ -126,6 +126,7 @@ dialog::backdrop { background: #10282c8c; }
   .mainContent { padding-top: 21px; }
   .toolbar, .pager { padding: 10px; }
   .toolbar .search { width: 100%; }
+  .tableScroll table { min-width: 690px; }
   th, td { padding: 8px 10px; }
   .button, .textButton, .iconButton { min-height: 44px; min-width: 44px; }
 }
