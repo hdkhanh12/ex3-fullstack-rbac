@@ -6,7 +6,7 @@
 
 Yêu cầu Node.js 22 và MongoDB Atlas hoặc MongoDB replica set. Giao dịch MongoDB bảo vệ quy tắc quản trị viên tối cao cuối cùng và tránh ghi đè khi các thao tác RBAC diễn ra đồng thời.
 
-1. Tạo `backend/.env` từ `backend/.env.example`. Điền `MONGODB_URI` cho CSDL riêng của Ex3, đặt `JWT_SECRET` ngẫu nhiên dài và đặt bốn mật khẩu seed khác nhau. Giữ `.env` ở máy cá nhân.
+1. Tạo `backend/.env` từ `backend/.env.example`. Điền `MONGODB_URI` cho cluster riêng của Ex3, đặt `JWT_SECRET` ngẫu nhiên dài và đặt bốn mật khẩu seed khác nhau. Database mặc định là `it4409_rbac`, có thể đặt tên khác qua `MONGODB_DB_NAME`. Giữ `.env` ở máy cá nhân.
 2. Chạy bằng PowerShell từ thư mục project.
 
    ```powershell

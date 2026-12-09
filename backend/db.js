@@ -7,6 +7,7 @@ async function connectDatabase() {
   if (!process.env.MONGODB_URI) throw new Error('Thiếu cấu hình MONGODB_URI.');
   if (!connectionAttempt) {
     connectionAttempt = mongoose.connect(process.env.MONGODB_URI, {
+      dbName: process.env.MONGODB_DB_NAME || 'it4409_rbac',
       serverSelectionTimeoutMS: 7000,
       maxPoolSize: 10
     });
